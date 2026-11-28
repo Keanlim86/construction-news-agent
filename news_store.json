@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-28T07:07:44+08:00",
+  "last_run": "2026-11-29T07:07:47+08:00",
   "articles": [
     {
       "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0904-four-arrested-and-21-assisting-in-investigations-for-employment-related-offences",
@@ -1690,6 +1690,16 @@
       "summary": "URA is easing gross floor area exemption rules effective immediately, widening eligible roof eaves and sun-shading devices from 2m to 3m, exempting covered linkways, and extending M&E space exemptions to all basement floors; the Green Mark Incentive Scheme for Existing Buildings 2.0 is also being enhanced and extended to March 2030. Minister Chee Hong Tat announced the changes at REDAS' 67th anniversary dinner on 26 November 2026.",
       "date_published": "2026-11-26",
       "date_found": "2026-11-28",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/transport/plans-under-way-to-widen-tanah-merah-coast-road-near-changi-coast-walk",
+      "title": "Plans under way to widen Tanah Merah Coast Road near Changi Coast Walk",
+      "source": "The Straits Times",
+      "category": "Project Awards/Tenders",
+      "summary": "LTA called a tender on 16 Nov for works to widen Tanah Merah Coast Road and build a new flyover and bridges near Changi Coast Walk, the final stage of the Changi Southern Corridor project to improve roads around the future Changi Airport Terminal 5, with completion expected by 2034.",
+      "date_published": "2026-11-28",
+      "date_found": "2026-11-29",
       "is_new_today": true
     }
   ]
