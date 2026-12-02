@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-02T07:07:26+08:00",
+  "last_run": "2026-12-03T07:08:30+08:00",
   "articles": [
     {
       "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0904-four-arrested-and-21-assisting-in-investigations-for-employment-related-offences",
@@ -1731,6 +1731,46 @@
       "date_published": "2026-11-30",
       "date_found": "2026-12-01",
       "is_new_today": false
+    },
+    {
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/lta-awards-largest-public-sector-nec4-contract-for-thomson-east-.html",
+      "title": "LTA Awards Largest Public Sector NEC4 Contract For Thomson East Coast Line Extension",
+      "source": "Land Transport Authority",
+      "category": "Project Awards/Tenders",
+      "summary": "LTA has awarded a $433.14m contract to Shanghai Tunnel Engineering (Singapore) to build twin bored tunnels and a facility building between Sungei Bedok and the new Changi Airport Terminal 5 station for the Thomson-East Coast Line Extension. It is the largest public-sector contract to pilot BCA's NEC4 collaborative contracting framework, with construction starting Q2 2027.",
+      "date_published": "2026-12-02",
+      "date_found": "2026-12-03",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/upgrade-or-retire-singapores-ageing-data-centres-face-reckoning-under-new-efficiency-rules",
+      "title": "Upgrade or retire? Singapore's ageing data centres face reckoning under new efficiency rules",
+      "source": "The Business Times",
+      "category": "Policy/Regulatory",
+      "summary": "About 70 Singapore data centres of at least 3MW will need to hold a licence and meet new minimum energy-efficiency rules under the Digital Infrastructure Act, taking effect in 2027, pushing owners of older facilities - including Singtel, which plans to retire one Tai Seng facility and upgrade another - to weigh retrofit costs against redevelopment or retirement.",
+      "date_published": "2026-12-02",
+      "date_found": "2026-12-03",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/speech-by-minister-chee-hong-tat-at-the-real-estate-developers-association-of-singapore-redas-67th-anniversary-dinner",
+      "title": "Speech by Minister Chee Hong Tat at the Real Estate Developers' Association of Singapore (REDAS) 67th Anniversary Dinner",
+      "source": "Ministry of National Development",
+      "category": "Policy/Regulatory",
+      "summary": "At REDAS' 67th anniversary dinner, Minister Chee Hong Tat announced three URA Gross Floor Area exemption enhancements - wider eligible roof eaves/sun-shading devices, relaxed approval requirements outside conservation areas, and extending the M&E GFA exemption to all basement floors - plus enhancements to the Green Mark Incentive Scheme for Existing Buildings 2.0 to ease funding for building energy-efficiency retrofits.",
+      "date_published": "2026-11-26",
+      "date_found": "2026-12-03",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/reits-property/hong-leong-holdings-quek-kon-hui-road-ahead-property-giant",
+      "title": "Hong Leong Holdings' Quek Kon Hui on the road ahead for a property giant",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "Hong Leong Holdings executive Quek Kon Hui discussed the developer's plans to redevelop some of its commercial assets and strengthen its residential development capabilities, following a three-year, S$40m-plus asset enhancement overhaul of the 1976-built Hong Leong Building, while being more selective in land bids amid rising land prices and financing costs.",
+      "date_published": "2026-12-02",
+      "date_found": "2026-12-03",
+      "is_new_today": true
     }
   ]
 }
