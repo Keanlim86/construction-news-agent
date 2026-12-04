@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-04T07:08:00+08:00",
+  "last_run": "2026-12-05T07:07:30+08:00",
   "articles": [
     {
       "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0904-four-arrested-and-21-assisting-in-investigations-for-employment-related-offences",
@@ -1780,7 +1780,7 @@
       "summary": "MND's 1H2027 Government Land Sales Programme will release 10 Confirmed List and 11 Reserve List sites that can yield 9,200 private residential units, matching 2H2026's high supply level, with the Confirmed List's 4,760 units nearly 50% above the 2021-2023 average to meet resilient housing demand.",
       "date_published": "2026-12-02",
       "date_found": "2026-12-04",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/japan-steer-data-centres-power-rich-sites-meet-rising-demand",
@@ -1790,6 +1790,46 @@
       "summary": "Japan's government will direct data centre operators to sites with readily available power, including power plant and substation premises, and accelerate construction of new power plants by shortening environmental assessments, to meet projected AI data centre demand of over 10 gigawatts over the next five years.",
       "date_published": "2026-12-02",
       "date_found": "2026-12-04",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/7-taken-to-hospital-after-fire-in-jurong-island-silo-damping-down-ops-expected-to-be-prolonged",
+      "title": "1 dead, 5 still in hospital after Jurong Island silo blast; prolonged damping-down ops ahead",
+      "source": "The Straits Times",
+      "category": "Accidents/Workplace Safety",
+      "summary": "An explosion and fire in a biomass silo at the Tembusu Multi-Utilities Complex on Jurong Island on Dec 3 dislodged the silo cover, killing one worker and injuring six others; MOM has ordered occupier TP Utilities to halt all biomass-related work while it investigates.",
+      "date_published": "2026-12-04",
+      "date_found": "2026-12-05",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/housing/hip-2-could-ease-burden-of-home-repairs-for-elderly-residents",
+      "title": "HIP 2 could ease burden of home repairs for elderly residents",
+      "source": "The Straits Times",
+      "category": "Policy/Regulatory",
+      "summary": "HDB announced details of a second Home Improvement Programme (HIP 2) for flats aged 60 to 70, adding more comprehensive preventive-maintenance checks and new scanning technology to detect concrete deterioration before it becomes visible; the first batch of blocks will be named in 2027.",
+      "date_published": "2026-12-03",
+      "date_found": "2026-12-05",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www1.bca.gov.sg/resources/newsroom/speech-by-minister-chee-hong-tat-at-the-real-estate-developers--association-of-singapore--redas--67th-anniversary-dinner",
+      "title": "Speech by Minister Chee Hong Tat at the REDAS 67th Anniversary Dinner",
+      "source": "BCA",
+      "category": "Policy/Regulatory",
+      "summary": "Minister Chee Hong Tat announced URA Gross Floor Area exemption enhancements, widening eligible roof eaves/sun-shading devices, exempting covered linkways and extending the M&E basement exemption, alongside enhancements to the Green Mark Incentive Scheme for Existing Buildings 2.0 to encourage energy-efficiency retrofits.",
+      "date_published": "2026-11-26",
+      "date_found": "2026-12-05",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/international/asean/cracks-emerge-vietnams-fast-tracked-infrastructure-push",
+      "title": "Cracks emerge in Vietnam's fast-tracked infrastructure push",
+      "source": "The Business Times",
+      "category": "International/Regional News",
+      "summary": "Vietnam's infrastructure drive is straining under cash-flow, labour and regulatory pressure: Long Thanh International Airport's Dec 24 opening is in doubt after airlines sought a postponement, and developer Vingroup/Vinhomes has proposed deferring or suspending construction across 26 projects, including Hanoi metro lines, to conserve cash.",
+      "date_published": "2026-12-04",
+      "date_found": "2026-12-05",
       "is_new_today": true
     }
   ]
