@@ -1,27 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-05T07:07:30+08:00",
+  "last_run": "2026-12-06T07:07:14+08:00",
   "articles": [
-    {
-      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0904-four-arrested-and-21-assisting-in-investigations-for-employment-related-offences",
-      "title": "Four arrested, 21 assisting MOM investigation into construction-sector \"phantom worker\" scheme",
-      "source": "Ministry of Manpower",
-      "category": "Manpower/Labour",
-      "summary": "MOM arrested two company directors and two staff from a construction firm for allegedly making false declarations and collecting kickbacks by creating \"phantom workers\" to inflate the company's foreign worker quota. A further 21 people are assisting with the investigation.",
-      "date_published": "2026-09-04",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www1.bca.gov.sg/resources/newsroom/new-initiatives-to-strengthen-singapore-s-built-environment-capabilities-and-professions-unveiled-amidst-celebration-of-sector-excellence/",
-      "title": "BCA unveils Quantity Surveyors Workgroup recommendations to attract and develop built-environment talent",
-      "source": "Building and Construction Authority",
-      "category": "Manpower/Labour",
-      "summary": "BCA announced new initiatives to strengthen built environment professions, including recommendations from a Quantity Surveyors Workgroup to attract talent and develop professionals, plus measures to enhance regulatory competency among Qualified Persons, alongside sector excellence awards.",
-      "date_published": "2026-09-04",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
     {
       "url": "https://www.straitstimes.com/singapore/sites-in-mandai-and-upper-jurong-road-to-be-sold-for-purpose-built-dormitories-over-by-end-2027",
       "title": "Sites in Mandai and Upper Jurong Road to be sold for purpose-built dormitories, over by end-2027",
@@ -40,56 +20,6 @@
       "summary": "A 35-year-old worker died after being struck by a hose connected to a compressed-air pump while carrying out foundation works at 37 Jurong Port Road on the evening of 11 September 2026; MOM identified Keller Foundations (S E Asia) Pte Ltd as the worksite's occupier and employer and instructed it to stop all concreting works. It follows an earlier fatal scaffolding collapse on 3 August 2026 at a nearby Jurong Port construction site.",
       "date_published": "2026-09-11",
       "date_found": "2026-09-13",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www1.bca.gov.sg/resources/newsroom/next-phase-of-research-and-innovation-funding-initiatives--refreshed-green-mark-and-new-accreditation-scheme-drive-singapore-s-built-environment-forward/",
-      "title": "BCA commits $112m to R&D and launches Green Mark Version 7",
-      "source": "Building and Construction Authority",
-      "category": "Sustainability/Green Building",
-      "summary": "BCA announced $112 million in new Research, Innovation and Enterprise 2030 funding and launched Green Mark Version 7, a refreshed certification scheme with performance-based pathways aimed at accelerating building decarbonisation.",
-      "date_published": "2026-09-02",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www1.bca.gov.sg/resources/newsroom/singapore-accelerates-innovation-and-technology-adoption-to-drive-productivity-in-the-built-environment-sector/",
-      "title": "BCA launches Robot Leasing Support Scheme and virtual TOP/CSC inspections",
-      "source": "Building and Construction Authority",
-      "category": "New Technology/Innovation",
-      "summary": "BCA unveiled a Robot Leasing Support Scheme offering up to 50% co-funding for construction robotics, alongside a new whole-of-government virtual inspection process for Temporary Occupation Permit and Certificate of Statutory Completion approvals expected to cut approval times by up to two months.",
-      "date_published": "2026-09-02",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www1.bca.gov.sg/resources/newsroom/winner-of-the-inaugural-asia-pacific-edition-of-the-world-s-largest-competition-for-construction-start-ups/",
-      "title": "Civils.ai crowned gold winner of inaugural Asia Pacific Construction Startup Competition",
-      "source": "Building and Construction Authority",
-      "category": "New Technology/Innovation",
-      "summary": "ConTech startup Civils.ai won the Gold award at the inaugural Asia Pacific Pitch Day of the Construction Startup Competition, beating four other finalists in the regional contest for construction technology innovation.",
-      "date_published": "2026-09-02",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
-    {
-      "url": "https://highways.today/2026/08/27/singapore-ai-ibew-2026/",
-      "title": "International Built Environment Week 2026 puts AI at the centre of Singapore's construction industry",
-      "source": "Highways Today",
-      "category": "New Technology/Innovation",
-      "summary": "International Built Environment Week 2026, held 2-4 September at Marina Bay Sands alongside BEX Asia, focused on AI deployment across design, planning, robotics and building operations, featuring 174 exhibitors including 47 with AI-related offerings.",
-      "date_published": "2026-08-27",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.edgeprop.sg/property-news/uol-capitaland-singland-jv-tops-four-bids-new-upper-changi-road-gls-site-1537-psf-ppr",
-      "title": "UOL-CapitaLand-SingLand JV wins record $1.43b bid for New Upper Changi Road GLS site",
-      "source": "EdgeProp Singapore",
-      "category": "Project Awards/Tenders",
-      "summary": "A joint venture of UOL Group, CapitaLand Development and Singapore Land Group won URA's tender for a 99-year leasehold residential site at New Upper Changi Road with a top bid of $1.425 billion ($1,537 psf ppr), a record for Outside Central Region land, beating three other bidders when the tender closed on 1 September 2026.",
-      "date_published": "2026-09-01",
-      "date_found": "2026-09-06",
       "is_new_today": false
     },
     {
@@ -113,16 +43,6 @@
       "is_new_today": false
     },
     {
-      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework",
-      "title": "MOM to make four heat stress protection measures mandatory for outdoor workers from December 2026",
-      "source": "Ministry of Manpower",
-      "category": "Policy/Regulatory",
-      "summary": "MOM announced that cool drinking water, ice packs, breathable clothing and heat training will become mandatory workplace requirements for outdoor workers, alongside hourly rest breaks when the Wet Bulb Globe Temperature hits 32 degrees C. The measures, which affect construction and other outdoor sectors, take effect from 1 December 2026.",
-      "date_published": "2026-08-28",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
-    {
       "url": "https://www.malaymail.com/news/singapore/2026/09/08/singapore-workplace-fatalities-rise-in-first-half-of-2026-as-ministry-of-manpower-reviews-tougher-safety-measures/234420",
       "title": "Singapore workplace fatalities rise in first half of 2026 as Ministry of Manpower reviews tougher safety measures",
       "source": "Malay Mail",
@@ -130,26 +50,6 @@
       "summary": "MOM reported 21 workplace deaths in Singapore in H1 2026, an annualised fatal injury rate of 1.1 per 100,000 workers, with construction recording 69 fatal and major injuries (a rate of 24.1, the sector's lowest since 2020) even as smaller-scale renovation works saw a slight uptick. The ministry is reviewing a strengthened safety demerit points system and the bizSAFE programme, and has launched a Platform Worker Safety Workgroup alongside an expanded Multi-Agency Taskforce to tackle vehicular risks.",
       "date_published": "2026-09-08",
       "date_found": "2026-09-09",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.asiaone.com/singapore/canberra-residences-mcst-sues-contractor-defects",
-      "title": "Canberra Residences owners sue contractor over unresolved decade-old defects",
-      "source": "AsiaOne (The Straits Times)",
-      "category": "Legal & Disputes/Arbitration",
-      "summary": "Canberra Residences' management corporation is suing contractor MCC Engineering, alleging breach of a 2020 settlement meant to fix defects -- including water seepage, ponding and shattered balcony glass -- dating back to the condo's 2013 completion. An 11-day trial is set to begin on 20 October 2026.",
-      "date_published": "2026-08-30",
-      "date_found": "2026-09-06",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.theedgesingapore.com/capital/results/wee-hur-reports-1hfy2026-earnings-453-mil-171-sees-recurring-income-base-broaden",
-      "title": "Wee Hur reports 1HFY2026 earnings of $45.3 mil, up 17.1%; sees recurring income base broaden",
-      "source": "The Edge Singapore",
-      "category": "Media Features/Company News",
-      "summary": "Wee Hur Holdings reported 1HFY2026 (ended 30 June) earnings of $45.3 million, up 17.1% year-on-year, on revenue of $163.6 million, driven by a 162.5% surge in construction revenue and a 50.7% jump in workers' dormitory revenue from Pioneer Lodge's ramp-up. The group is broadening its recurring income base via student-accommodation expansion, the upcoming DoubleTree by Hilton Singapore Robertson Quay, and its stake in Wycombe Abbey International School Singapore.",
-      "date_published": "2026-08-16",
-      "date_found": "2026-09-06",
       "is_new_today": false
     },
     {
@@ -210,16 +110,6 @@
       "summary": "Goldman Sachs economists estimate China's shift away from presales toward a completed-homes sales model -- which historically funded roughly 40% of developers' construction capital -- will cut government land sale revenue by 30%, worsening pressure on already-stretched local government finances after land sale revenue fell 30.8% year-on-year in the first seven months of 2026. The overhaul raises the presale threshold to topping out a building's main structure, curbing cash-strapped developers' ability to buy new land.",
       "date_published": "2026-09-07",
       "date_found": "2026-09-09",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-09-02/builder-s-bust-jolts-private-lenders-drawn-by-15-yearly-returns",
-      "title": "Bathla Group's collapse jolts Australia's private credit lenders",
-      "source": "Bloomberg",
-      "category": "International/Regional News",
-      "summary": "Sydney developer Bathla Group collapsed into voluntary administration owing about A$3.4 billion (A$3.08b to secured lenders), rattling private-credit funds that had financed its projects on promises of roughly 15% annual returns. Administrators have warned that construction on sites whose lenders don't join an emergency funding deal may not be able to continue.",
-      "date_published": "2026-09-02",
-      "date_found": "2026-09-06",
       "is_new_today": false
     },
     {
@@ -1800,7 +1690,7 @@
       "summary": "An explosion and fire in a biomass silo at the Tembusu Multi-Utilities Complex on Jurong Island on Dec 3 dislodged the silo cover, killing one worker and injuring six others; MOM has ordered occupier TP Utilities to halt all biomass-related work while it investigates.",
       "date_published": "2026-12-04",
       "date_found": "2026-12-05",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.straitstimes.com/singapore/housing/hip-2-could-ease-burden-of-home-repairs-for-elderly-residents",
@@ -1810,7 +1700,7 @@
       "summary": "HDB announced details of a second Home Improvement Programme (HIP 2) for flats aged 60 to 70, adding more comprehensive preventive-maintenance checks and new scanning technology to detect concrete deterioration before it becomes visible; the first batch of blocks will be named in 2027.",
       "date_published": "2026-12-03",
       "date_found": "2026-12-05",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www1.bca.gov.sg/resources/newsroom/speech-by-minister-chee-hong-tat-at-the-real-estate-developers--association-of-singapore--redas--67th-anniversary-dinner",
@@ -1820,7 +1710,7 @@
       "summary": "Minister Chee Hong Tat announced URA Gross Floor Area exemption enhancements, widening eligible roof eaves/sun-shading devices, exempting covered linkways and extending the M&E basement exemption, alongside enhancements to the Green Mark Incentive Scheme for Existing Buildings 2.0 to encourage energy-efficiency retrofits.",
       "date_published": "2026-11-26",
       "date_found": "2026-12-05",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/international/asean/cracks-emerge-vietnams-fast-tracked-infrastructure-push",
@@ -1830,7 +1720,7 @@
       "summary": "Vietnam's infrastructure drive is straining under cash-flow, labour and regulatory pressure: Long Thanh International Airport's Dec 24 opening is in doubt after airlines sought a postponement, and developer Vingroup/Vinhomes has proposed deferring or suspending construction across 26 projects, including Hanoi metro lines, to conserve cash.",
       "date_published": "2026-12-04",
       "date_found": "2026-12-05",
-      "is_new_today": true
+      "is_new_today": false
     }
   ]
 }
