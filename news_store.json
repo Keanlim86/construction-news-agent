@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-07T07:06:50+08:00",
+  "last_run": "2026-12-08T07:06:47+08:00",
   "articles": [
     {
       "url": "https://www.straitstimes.com/singapore/sites-in-mandai-and-upper-jurong-road-to-be-sold-for-purpose-built-dormitories-over-by-end-2027",
@@ -33,16 +33,6 @@
       "is_new_today": false
     },
     {
-      "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/changi-airport-group-new-office-building-t3.html",
-      "title": "Changi Airport Group awards contract for new office development at Terminal 3",
-      "source": "Changi Airport Group",
-      "category": "Project Awards/Tenders",
-      "summary": "Changi Airport Group awarded Nakano Singapore a contract to build a six-storey landside office development at Terminal 3, providing about 9,600 sq m of office space across five levels plus a revamped coach stand, to ease capacity constraints as existing T1-T4 landside office space nears its limits. The office block is due for completion in H1 2028 and the coach stand works in H2 2028.",
-      "date_published": "2026-07-16",
-      "date_found": "2026-09-08",
-      "is_new_today": false
-    },
-    {
       "url": "https://www.malaymail.com/news/singapore/2026/09/08/singapore-workplace-fatalities-rise-in-first-half-of-2026-as-ministry-of-manpower-reviews-tougher-safety-measures/234420",
       "title": "Singapore workplace fatalities rise in first half of 2026 as Ministry of Manpower reviews tougher safety measures",
       "source": "Malay Mail",
@@ -53,16 +43,6 @@
       "is_new_today": false
     },
     {
-      "url": "https://mothership.sg/2026/08/jurong-scaffolding-man-dies/",
-      "title": "Worker, 23, dies after scaffolding collapse at Jurong Port construction site",
-      "source": "Mothership.SG",
-      "category": "Accidents/Workplace Safety",
-      "summary": "A 23-year-old worker died on 3 August 2026 after a formwork structure fell from the fifth storey of a building under construction and struck the lorry he was seated in, at the Jurong Port Integrated Construction and Prefabrication Hub project. Main contractor HPC Builders was instructed to cease all formwork activities as MOM investigates.",
-      "date_published": "2026-08-03",
-      "date_found": "2026-09-08",
-      "is_new_today": false
-    },
-    {
       "url": "https://www.bloomberg.com/news/articles/2026-09-09/china-sours-on-tool-that-helped-real-estate-firms-overhaul-debt",
       "title": "China's securities regulator balks at bonds that helped property developers restructure debt",
       "source": "Bloomberg",
@@ -70,26 +50,6 @@
       "summary": "China's CSRC has begun declining to register mandatory convertible bonds -- a debt-to-equity tool central to several developers' offshore restructurings -- rejecting Country Garden's filing over its status as a discredited entity and pushing back on Sino-Ocean Group's plans. Bloomberg Intelligence estimates the affected restructurings could have created over 27 billion new shares, adding fresh uncertainty for an industry that has defaulted on roughly $130 billion of debt.",
       "date_published": "2026-09-09",
       "date_found": "2026-09-09",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-09-07/bathla-s-2-5-billion-property-debt-crisis-faces-fresh-tests",
-      "title": "Bathla Group faces funding talks as $2.5 billion debt crisis deepens",
-      "source": "Bloomberg",
-      "category": "International/Regional News",
-      "summary": "Insolvent Australian developer Bathla Group secured a temporary funding agreement with five lenders on 7 September 2026, buying two more weeks of survival after standing down about 213 of its 350 staff and halting work at most of its sites, with only 14 continuing; the group carries roughly $3.4 billion in total debt.",
-      "date_published": "2026-09-07",
-      "date_found": "2026-09-08",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.channelnewsasia.com/asia/bangkok-data-centres-scrutiny-safety-regulatory-gaps-6366791",
-      "title": "Bangkok data centres face scrutiny over safety, regulatory gaps",
-      "source": "Channel News Asia",
-      "category": "International/Regional News",
-      "summary": "Bangkok's more than 30 data centres are under scrutiny after regulators found some operators classifying their buildings as warehouses to skirt stricter industrial rules, with backup diesel stores as high as 429,000 litres escaping fuel-depot classification under Thailand's 500,000-litre threshold. The Thai government has suspended new standalone data centre projects and formed a Data Centre Business Policy Committee to set unified national standards on safety, energy, water and land use.",
-      "date_published": "2026-09-07",
-      "date_found": "2026-09-08",
       "is_new_today": false
     },
     {
@@ -1720,7 +1680,7 @@
       "summary": "LTA awarded Shanghai Tunnel Engineering Co (Singapore) a S$433.14 million contract to build twin bored tunnels and a facility building linking Sungei Bedok station to the future Changi Airport Terminal 5 station, LTA's first contract to pilot its NEC4 collaborative contracting framework. Construction is set to begin in Q2 2027, with passenger service slated for the mid-2030s.",
       "date_published": "2026-12-02",
       "date_found": "2026-12-07",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/companies-markets/koh-brothers-eco-engineering-affirms-going-concern-status-following-arbitration-award",
@@ -1730,7 +1690,7 @@
       "summary": "Koh Brothers Eco Engineering said it can pay an arbitration award ordering its subsidiary KBCE to pay a joint-venture partner S$24.5 million and US$4.3 million within 28 days, using existing cash and credit facilities without relying on JV funds or its planned rights issue. The board said the award, issued 25 Nov, does not raise significant doubt about the group's ability to continue as a going concern.",
       "date_published": "2026-12-06",
       "date_found": "2026-12-07",
-      "is_new_today": true
+      "is_new_today": false
     }
   ]
 }
