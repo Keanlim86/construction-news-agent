@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-09T07:07:19+08:00",
+  "last_run": "2026-12-10T07:07:54+08:00",
   "articles": [
     {
       "url": "https://www.straitstimes.com/singapore/sites-in-mandai-and-upper-jurong-road-to-be-sold-for-purpose-built-dormitories-over-by-end-2027",
@@ -1660,6 +1660,26 @@
       "summary": "The Ministry of Law said amendments to the Land Titles (Strata) Act will take effect in Q1 2027, lowering the collective-sale consent threshold to 70-65% (from 80%) for developments aged 40 years and above, prompting about 250 ageing private developments to prepare fresh collective sale bids.",
       "date_published": "2026-12-08",
       "date_found": "2026-12-09",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/property/cdl-launch-wynwood-grand-executive-condo-woodlands-s1783-psf-upwards",
+      "title": "CDL to launch Wynwood Grand executive condo in Woodlands at S$1,783 psf upwards",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "City Developments Ltd will open e-applications on 11 Dec for its 430-unit Wynwood Grand executive condominium in Woodlands, the first EC launch there since 2016, with prices starting from S$1,783 psf.",
+      "date_published": "2026-12-09",
+      "date_found": "2026-12-10",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/international/asean/philippine-builder-vista-land-risks-first-bond-payment-miss",
+      "title": "Philippine builder Vista Land risks first bond payment miss",
+      "source": "The Business Times",
+      "category": "International/Regional News",
+      "summary": "Trading in bonds issued by major Philippine property developer Vista Land and Lifescapes was halted after it failed to confirm repayment of 3.17 billion pesos (US$49.4m) in notes that matured this week, amid a prolonged downturn in the Philippine housing market.",
+      "date_published": "2026-12-09",
+      "date_found": "2026-12-10",
       "is_new_today": true
     }
   ]
