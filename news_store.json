@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-11T07:08:58+08:00",
+  "last_run": "2026-12-12T07:09:01+08:00",
   "articles": [
-    {
-      "url": "https://www.straitstimes.com/singapore/sites-in-mandai-and-upper-jurong-road-to-be-sold-for-purpose-built-dormitories-over-by-end-2027",
-      "title": "Sites in Mandai and Upper Jurong Road to be sold for purpose-built dormitories, over by end-2027",
-      "source": "The Straits Times",
-      "category": "Manpower/Labour",
-      "summary": "MOM and MND jointly announced that JTC will launch two new purpose-built dormitory sites for tender in the second half of 2027 -- Lorong Lada Hitam 1 in Mandai (10.7ha, about 15,000 beds) and Jurong Apartments at 529 Upper Jurong Road (2ha, about 8,100 beds) -- each on a 30-year lease, as part of a plan to add roughly 71,500 new dormitory beds by the early 2030s to meet employer demand for migrant worker housing.",
-      "date_published": "2026-09-11",
-      "date_found": "2026-09-12",
-      "is_new_today": false
-    },
     {
       "url": "https://mustsharenews.com/man-jurong-port-road/",
       "title": "35-year-old man dies in work-related incident at Jurong Port Road worksite",
@@ -1670,7 +1660,7 @@
       "summary": "National Development Minister Chee Hong Tat said the Government will review rules to push Singapore's built environment sector toward being the world's most collaborative, productive and technologically enabled, building on efforts like the Action Team to Improve Built Environment Productivity.",
       "date_published": "2026-12-10",
       "date_found": "2026-12-11",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.straitstimes.com/singapore/housing/about-20000-bto-flats-to-be-launched-in-2027-record-7400-two-room-flexi-units-for-singles-and",
@@ -1680,7 +1670,7 @@
       "summary": "HDB will launch about 20,000 Build-To-Order flats in 2027, including a record 7,400 two-room flexi units and 3,800 units with waiting times under three years, National Development Minister Chee Hong Tat said.",
       "date_published": "2026-12-10",
       "date_found": "2026-12-11",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/property/bright-lights-big-city-creative-signage-vibrant-lighting-liven-singapores-city-centre",
@@ -1690,7 +1680,7 @@
       "summary": "URA will introduce a new Creative Signage Zone regulatory framework from Dec 10, giving building owners and developers more flexibility for lighting and signage displays in the Central Area, alongside a 2027 international lighting design competition and a December 2026 consultancy tender for Marina Bay's skyline lighting.",
       "date_published": "2026-12-10",
       "date_found": "2026-12-11",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.straitstimes.com/singapore/housing/more-public-engagement-for-sites-like-maju-forest-as-spore-addresses-competing-needs-chee-hong-tat",
@@ -1700,7 +1690,7 @@
       "summary": "National Development Minister Chee Hong Tat said more extensive public engagement will take place for land sites with significant environmental or heritage value, after feedback led authorities to retain more greenery at Maju Forest and Gillman Barracks, cutting about 1,200 planned homes there.",
       "date_published": "2026-12-10",
       "date_found": "2026-12-11",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.straitstimes.com/singapore/courts-crime/man-charged-over-allegations-that-he-received-kickbacks-from-facilitating-illegal-employment",
@@ -1710,7 +1700,7 @@
       "summary": "Ho Yeow Teck, 64, formerly a director of L2M Engineering and manager of MMT Engineering, was charged with 19 offences under the Employment of Foreign Manpower Act for illegally importing migrant labour and collecting more than $25,000 in kickbacks from workers between 2022 and 2024.",
       "date_published": "2026-12-10",
       "date_found": "2026-12-11",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.mnd.gov.sg/newsroom/speeches/view/speech-by-2m-indranee-rajah-at-the-quantity-surveyor-qs-convention",
@@ -1720,7 +1710,7 @@
       "summary": "Second Minister for National Development Indranee Rajah announced three new initiatives to attract talent into the quantity surveying profession, including a free SISV \"QS Playbook\" to raise awareness of the profession among students, parents and mid-career switchers.",
       "date_published": "2026-12-09",
       "date_found": "2026-12-11",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/companies-markets/sea-build-s1-2-billion-ai-data-centre-jurong-island",
@@ -1730,7 +1720,7 @@
       "summary": "Sea will invest S$1.2 billion over 10 years to design and build its first self-developed data centre, a 40MW facility in the Jurong Island Data Centre Park, with groundbreaking planned for early 2027 and operations starting by 2029.",
       "date_published": "2026-12-10",
       "date_found": "2026-12-11",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/companies-markets/reits-property/chinese-developers-rights-issue-triggers-us3-6-billion-sell",
@@ -1740,6 +1730,26 @@
       "summary": "Shares of state-backed China Resources Land plunged as much as 14%, wiping out up to US$3.6 billion in market value, after it moved to raise up to HK$23.3 billion through a steeply discounted rights issue to fund property development and mall investments.",
       "date_published": "2026-12-09",
       "date_found": "2026-12-11",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/transport/golf-driving-range-moved-canals-re-routed-for-construction-of-3-stations-on-tel-downtown-line",
+      "title": "Golf driving range moved, canals re-routed for construction of 3 stations on TEL, Downtown Line",
+      "source": "The Straits Times",
+      "category": "Project Awards/Tenders",
+      "summary": "LTA detailed the construction challenges in completing Bedok South, Sungei Bedok and Xilin MRT stations plus the East Coast Integrated Depot, including relocating part of a golf driving range, diverting two live canals, and tunnelling above a deep sewer; the stations open on 26 December after Covid-related delays pushed back the original 2024 completion.",
+      "date_published": "2026-12-11",
+      "date_found": "2026-12-12",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/opinion-features/solarmaxxing-singapores-all-out-drive-turn-sunshine-power",
+      "title": "'Solarmaxxing': Singapore's all-out drive to turn sunshine into power",
+      "source": "The Business Times",
+      "category": "Sustainability/Green Building",
+      "summary": "As Singapore raises its solar targets to 4 GWp by 2035, industry players say future capacity will increasingly come from building facades and other non-rooftop surfaces; Equinix's newly opened SG6 data centre in Jalan Tukang used building-integrated photovoltaics on its facade, requiring close coordination between solar specialists, structural engineers and architects during construction.",
+      "date_published": "2026-12-11",
+      "date_found": "2026-12-12",
       "is_new_today": true
     }
   ]
