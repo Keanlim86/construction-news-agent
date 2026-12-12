@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-12T07:09:01+08:00",
+  "last_run": "2026-12-13T07:09:11+08:00",
   "articles": [
-    {
-      "url": "https://mustsharenews.com/man-jurong-port-road/",
-      "title": "35-year-old man dies in work-related incident at Jurong Port Road worksite",
-      "source": "MustShareNews",
-      "category": "Accidents/Workplace Safety",
-      "summary": "A 35-year-old worker died after being struck by a hose connected to a compressed-air pump while carrying out foundation works at 37 Jurong Port Road on the evening of 11 September 2026; MOM identified Keller Foundations (S E Asia) Pte Ltd as the worksite's occupier and employer and instructed it to stop all concreting works. It follows an earlier fatal scaffolding collapse on 3 August 2026 at a nearby Jurong Port construction site.",
-      "date_published": "2026-09-11",
-      "date_found": "2026-09-13",
-      "is_new_today": false
-    },
     {
       "url": "https://www.bloomberg.com/news/articles/2026-09-13/china-s-property-overhaul-puts-strain-on-local-government-income",
       "title": "China's property overhaul puts strain on local government income",
@@ -1740,7 +1730,7 @@
       "summary": "LTA detailed the construction challenges in completing Bedok South, Sungei Bedok and Xilin MRT stations plus the East Coast Integrated Depot, including relocating part of a golf driving range, diverting two live canals, and tunnelling above a deep sewer; the stations open on 26 December after Covid-related delays pushed back the original 2024 completion.",
       "date_published": "2026-12-11",
       "date_found": "2026-12-12",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/opinion-features/solarmaxxing-singapores-all-out-drive-turn-sunshine-power",
@@ -1750,6 +1740,26 @@
       "summary": "As Singapore raises its solar targets to 4 GWp by 2035, industry players say future capacity will increasingly come from building facades and other non-rooftop surfaces; Equinix's newly opened SG6 data centre in Jalan Tukang used building-integrated photovoltaics on its facade, requiring close coordination between solar specialists, structural engineers and architects during construction.",
       "date_published": "2026-12-11",
       "date_found": "2026-12-12",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/punggol-digital-district-be-singapores-first-robot-precinct-50-robots-trial",
+      "title": "Punggol Digital District to be Singapore's first robot precinct, with 50 robots on trial",
+      "source": "The Business Times",
+      "category": "New Technology/Innovation",
+      "summary": "Punggol Digital District will host Singapore's first robot precinct from Q1 2027, with more than 30 companies deploying about 50 robots for cleaning, security patrol, delivery and assisted mobility across the 52ha district, in a joint JTC Corporation, IMDA, National Robotics Programme and SIT trial to build robot-ready infrastructure and a regulatory test bed.",
+      "date_published": "2026-12-11",
+      "date_found": "2026-12-13",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/teochew-pioneer-seah-eu-chins-grave-under-study-for-retention-in-new-toa-payoh-west-neighbourhood",
+      "title": "Teochew pioneer Seah Eu Chin's grave under study for retention in new Toa Payoh West neighbourhood",
+      "source": "The Straits Times",
+      "category": "Media Features/Company News",
+      "summary": "HDB is studying how to retain and integrate the roughly 150-year-old grave of Teochew merchant Seah Eu Chin, located on a forested hill, into its newly unveiled Toa Payoh West masterplan, which will place the grave between planned high-rise housing blocks and a school.",
+      "date_published": "2026-12-13",
+      "date_found": "2026-12-13",
       "is_new_today": true
     }
   ]
