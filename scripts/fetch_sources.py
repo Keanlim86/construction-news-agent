@@ -6,7 +6,8 @@ Straits Times RSS, Business Times RSS, the ST MND tag page, the LTA newsroom
 listing, MND speeches + press releases (via MND's Directus API), the MOM
 (Ministry of Manpower) press-releases listing, the BCA newsroom RSS,
 Shimizu Corporation's English "News & Information" listing, UOL Group's
-press-releases listing, and the CapitaLand newsroom (via its listing API). It keeps items inside the date
+press-releases listing, the CapitaLand newsroom (via its listing API), and the
+Strata Titles Boards' News & Judgments listing. It keeps items inside the date
 window whose URL is not already in news_store.json or news_archive.json,
 applies a loose construction-relevance keyword filter (the model still makes
 the final call), and prints one line per candidate.
@@ -50,6 +51,7 @@ MOM_LIST = "https://www.mom.gov.sg/newsroom/press-releases"
 BCA_RSS = "https://www1.bca.gov.sg/resources/newsroom/rss.xml"
 SHIMIZU_LIST = "https://www.shimz.co.jp/en/information/"
 UOL_LIST = "https://www.uol.com.sg/investors-and-media/press-releases/"
+STB_LIST = "https://www.stratatb.gov.sg/news-and-judgments/"
 # CapitaLand's newsroom page fills its list client-side from this AEM endpoint
 # (selectors copied from the page's JS; {years} = "<last year>-<this year>").
 CAPITALAND_API = ("https://www.capitaland.com/api-v1/capitaland/newslisting.listFrom.tags"
@@ -236,6 +238,29 @@ def uol():
     return out
 
 
+def stratatb():
+    # Server-rendered (Isomer) listing of STB Grounds of Decision (PDFs on
+    # isomer-user-content.by.gov.sg) and board News items. Written grounds lag
+    # media coverage of a ruling by weeks, so this mainly catches rulings that
+    # never get press coverage; a searches.txt query covers same-week reports.
+    out = []
+    page = get(STB_LIST, timeout=60)
+    pattern = re.compile(
+        r'<a[^>]+href="([^"]+)"[^>]*>\s*<p class="prose-label-md-regular hidden shrink-0 '
+        r'text-base-content-subtle md:block md:w-\[140px\]">([^<]+)</p>.*?'
+        r'<span class="line-clamp-3" title="([^"]*)"', re.S)
+    for href, d, title in pattern.findall(page):
+        try:
+            date = datetime.strptime(clean(d), "%d %B %Y").date()
+        except ValueError:
+            date = None
+        # Judgment PDF filenames can contain raw spaces/&amp; in the href attribute
+        # (e.g. ".../STB 34 &amp; 35 Villa Des Flores.pdf"); unescape then percent-encode.
+        url = urllib.parse.quote(urllib.parse.urljoin(STB_LIST, html.unescape(href)), safe=":/?&=#%")
+        out.append({"src": "STB", "date": date, "title": clean(title), "url": url, "blurb": ""})
+    return out
+
+
 def capitaland():
     years = f"{datetime.now(SGT).year - 1}-{datetime.now(SGT).year}"
     out = []
@@ -290,7 +315,7 @@ def list_candidates(days):
         ("ST RSS", lambda: rss(ST_RSS, "ST")), ("BT RSS", lambda: rss(BT_RSS, "BT")),
         ("ST MND tag", st_mnd_tag), ("LTA", lta), ("MND", mnd), ("MOM", mom),
         ("BCA RSS", lambda: rss(BCA_RSS, "BCA")), ("Shimizu", shimizu), ("UOL", uol),
-        ("CapitaLand", capitaland),
+        ("CapitaLand", capitaland), ("STB", stratatb),
     ]
     lines, stats, errors = [], [], []
     for name, fn in sources:
@@ -308,10 +333,10 @@ def list_candidates(days):
             text = it["title"] + " " + it["blurb"]
             if it["src"] == "CapitaLand" and CAPITALAND_SKIP.search(it["title"]):
                 continue
-            # MND, BCA, Shimizu, UOL and CapitaLand items skip the keyword filter: BCA is the
-            # regulator, and the watchlist firms' titles rarely say "Singapore" or
+            # MND, BCA, Shimizu, UOL, CapitaLand and STB items skip the keyword filter: BCA/STB
+            # are regulators/tribunals, and the watchlist firms' titles rarely say "Singapore" or
             # "construction" (the model applies the SG test and judges relevance).
-            is_mnd = it["src"].startswith(("MND", "ST-MND", "BCA", "Shimizu", "UOL", "CapitaLand"))
+            is_mnd = it["src"].startswith(("MND", "ST-MND", "BCA", "Shimizu", "UOL", "CapitaLand", "STB"))
             is_mom = it["src"] == "MOM"
             if is_mom and MOM_SKIP.search(it["title"]):
                 continue

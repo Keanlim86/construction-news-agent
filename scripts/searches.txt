@@ -12,6 +12,7 @@ Singapore construction safety OR accident
 Singapore construction sustainability OR "Green Mark"
 Singapore construction manpower OR "foreign workers"
 Singapore construction dispute OR arbitration OR lawsuit
+Singapore Strata Titles Board OR MCST ruling OR dispute OR tribunal
 Singapore construction tender OR contract awarded
 # --- Dedicated topics
 Singapore construction robots OR robotics OR automation OR autonomous machinery OR BIM

@@ -198,6 +198,25 @@ Skip any unreachable/paywalled source and continue.
     development, launch/sales, land, AEI/redevelopment, sustainability and
     group-level company news; discard CSR and overseas-only items unless they
     clear cat. 10.
+  - **Strata Titles Boards (STB) News & Judgments** (`stratatb.gov.sg/news-and-judgments/`)
+    added 2026-12-14 after a Zaobao report on an STB ruling (two commercial-unit
+    owners' 17-order application over residents parking in a commercial carpark
+    and unapproved awnings, dismissed with $12,000 costs) was missed. Server-rendered
+    (Isomer CMS): `<a href="URL"><p class="...md:w-[140px]">D Month YYYY</p>...
+    <span class="line-clamp-3" title="TITLE">`. Judgments are Grounds of Decision
+    PDFs on `isomer-user-content.by.gov.sg` (filenames can contain raw spaces/`&amp;`
+    in the href — unescape then percent-encode before fetching); News items are
+    board-administration notices (member appointments/retirements) on relative
+    `/news-and-judgments/...` paths. `fetch_sources.py text URL` reads the PDFs
+    like UOL's. Auto-included (titles are case names like "STB 36 of 2026 –
+    Robinson Suites", never say "construction"); judge each on its merits against
+    cat. 2 (MCST/strata disputes), skip pure board-administration notices.
+    **Written grounds lag press coverage by weeks** (the carpark/awnings ruling
+    was reported 12 Dec but as of 14 Dec the newest listed judgment was from
+    16 Oct), so this source mainly catches rulings that never get media coverage;
+    a `searches.txt` query (`Singapore Strata Titles Board OR MCST ruling OR
+    dispute OR tribunal`) covers same-week press reports like Zaobao's, which
+    isn't itself a direct source.
 - **Category seeds**: safety, sustainability, manpower, disputes, tenders, plus
   dedicated queries:
   - Tech: `Singapore construction robots OR robotics OR automation OR autonomous machinery OR BIM`
@@ -398,6 +417,7 @@ When the user reports a missed story, fix the source gap, not just the query:
 | 11-20 | [UOL/CLD unveil 1,268-unit Thomson Reserve, Bright Hill Drive; previews 17 Oct, launch 31 Oct 2026](https://www.uol.com.sg/wp-content/uploads/uol-news-releases/Media_Release_UOL_Group_and_CLD_to_unveil_1_268-Unit_Thomson_Reserve_15_Oct.pdf) (15 Oct) | 9 | Source not fetched: UOL was on the watchlist (search only) but its press-releases page was not read directly; found while adding that page (now a source in `fetch_sources.py`) |
 | 11-20 | [UOL/CLD sell 1,143 of 1,268 Thomson Reserve units (>90%) at launch, avg $2,900 psf](https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/october/thomson-reserve-sold-90-per-cent-launch.html) (31 Oct) | 9 | Source not fetched: CapitaLand newsroom (JS-rendered) was not read; found while adding its listing API as a source |
 | 11-20 | [Tampines Mall completes S$24m AEI](https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/november/tampines-mall-completes-sgd24-million-asset-enhancement-initiative-with-21-new-brands-and-the-east-largest-beauty-cluster.html) (10 Nov) | 4 | Same as above; title lacks construction keywords, so RSS/search coverage would also have been filtered |
+| 12-14 | [Zaobao: two commercial-unit owners lose bid for 17 orders over residents' use of commercial carpark, STB orders them to pay $12,000 costs](https://www.zaobao.com.sg/en/news/singapore/two-owners-lose-bid-17-orders-over-residents-use-commercial-carpark-ordered-pay-12000-costs) (12 Dec) | 2 | Not indexed by search (no query targeted Strata Titles Board/MCST rulings) and Zaobao isn't a direct source; the STB's own decisions listing is server-rendered and readable but its written grounds lag press coverage by weeks, so it alone wouldn't have caught this one either (STB listing now added to `fetch_sources.py` as a backstop; a dedicated `searches.txt` query now covers press reports) |
 
 Related non-miss (2026-09-21): an ST Jurong Port Road hose-strike death was
 already stored via a MustShareNews URL — URL dedup working as designed.
