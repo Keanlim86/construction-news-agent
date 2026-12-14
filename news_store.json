@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-14T12:49:23+08:00",
+  "last_run": "2026-12-15T07:06:38+08:00",
   "articles": [
-    {
-      "url": "https://www.bloomberg.com/news/articles/2026-09-13/china-s-property-overhaul-puts-strain-on-local-government-income",
-      "title": "China's property overhaul puts strain on local government income",
-      "source": "Bloomberg",
-      "category": "International/Regional News",
-      "summary": "Beijing scrapped a land auction for a roughly $1.1 billion Jiangtai plot in early September 2026 after only one of three interested developers turned up to bid, days after China's presale-financing overhaul cut area-based land sales 36% week-on-week across 70 major cities; Goldman Sachs projects the reform could cut government land-sale revenue by 30%, straining already-stretched local government finances.",
-      "date_published": "2026-09-13",
-      "date_found": "2026-09-15",
-      "is_new_today": false
-    },
     {
       "url": "https://www1.bca.gov.sg/resources/newsroom/bca-partners-with-google-maps-and-open-government-products-to-provide-easy-access-to-information-on-family--and-wheelchair-friendly-features-in-buildings-across-singapore-/",
       "title": "BCA partners with Google Maps and Open Government Products to map family- and wheelchair-friendly building features",
@@ -1770,7 +1760,7 @@
       "summary": "A segment of the conserved Ellison Building was removed in 2026 to make way for the North-South Corridor tunnel; after tunnel works finish in late 2027, LTA and URA will reinstate the salvaged facade and structure, supported by 136 micropiles, by end-2028.",
       "date_published": "2026-12-14",
       "date_found": "2026-12-14",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1012-former-company-director-charged-for-illegal-labour-importation-and-collection-of-kickbacks",
@@ -1780,7 +1770,7 @@
       "summary": "Ho Yeow Teck, former director of L2M Engineering, manager of MMT Engineering and sole proprietor of VH Contractor, was charged with 19 offences under the Employment of Foreign Manpower Act, including illegal labour importation and collecting more than $25,000 in kickbacks from migrant workers.",
       "date_published": "2026-12-10",
       "date_found": "2026-12-14",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.zaobao.com.sg/en/news/singapore/two-owners-lose-bid-17-orders-over-residents-use-commercial-carpark-ordered-pay-12000-costs",
@@ -1790,6 +1780,26 @@
       "summary": "Two commercial-unit owners at a mixed-use development applied to the Strata Titles Boards for 17 orders against the management council, objecting to residents parking in the commercial carpark and to its handling of unapproved residential awnings; the STB dismissed all 17 orders and ordered the owners to pay the council $12,000 in legal costs.",
       "date_published": "2026-12-12",
       "date_found": "2026-12-14",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.straitstimes.com/tech/aws-looks-to-add-100mw-of-new-data-centre-capacity-in-singapore",
+      "title": "AWS looks to add 100MW of new data centre capacity in Singapore",
+      "source": "The Straits Times",
+      "category": "Project Awards/Tenders",
+      "summary": "Amazon Web Services signed an MOU with Singapore's Economic Development Board on 14 Dec for the proposed allocation of 100MW of additional data centre capacity under the Strategic Digital Infrastructure Scheme, to meet growing cloud and AI demand.",
+      "date_published": "2026-12-14",
+      "date_found": "2026-12-15",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/housing/land-supply-for-private-housing-steady-at-a-high-level-in-first-half-2027-mnd",
+      "title": "Land supply for private housing steady 'at a high level' in first half of 2027: MND",
+      "source": "The Straits Times",
+      "category": "Policy/Regulatory",
+      "summary": "MND's 1H2027 Government Land Sales programme will offer 10 confirmed-list and 11 reserve-list sites that can yield 9,200 private residential units, including just one executive condominium site at Upper Changi Link, the first EC tender since tighter EC measures took effect in May 2026.",
+      "date_published": "2026-12-02",
+      "date_found": "2026-12-15",
       "is_new_today": true
     }
   ]
