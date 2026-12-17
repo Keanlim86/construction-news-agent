@@ -335,8 +335,13 @@ Brief", omit the icon) so it updates in place.
   incl. GitHub raw) and renders legend, stats, search, `.archived` pills
   (showing `archived_on`), empty and load-error states from it; no NEW badges
   or collapse. Only on runs where Step 4 archived something: Artifact
-  `publish` with `url` = the archive page URL and
-  `files: {"news_archive.json": "news_archive.json"}`, no `file_path`.
+  `publish` with `url` = the archive page URL,
+  `files: {"news_archive.json": "news_archive.json"}`, **and** `file_path`
+  set to the repo's own unmodified `archive.html` (verified 2026-12-17: the
+  Artifact tool now refuses a `files`-only publish with no `file_path` at
+  all, contradicting the older "no file_path" guidance here; passing the
+  repo's byte-identical copy is harmless since it's never edited, but never
+  pass a `file_path` other than the current `archive.html` as committed).
 
 **Step 6 — Commit, push, land on `main`, notify**: commit and push. The
 environment may force a per-run branch and block direct pushes to `main`;

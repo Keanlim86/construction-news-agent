@@ -24,7 +24,7 @@ It backs up the store, skips duplicate URLs, sets date_found and is_new_today, a
 STEP 5 - Dashboard
 Run: python3 scripts/render_dashboard.py   (never edit dashboard.html by hand; all chrome lives in scripts/dashboard_template.html)
 Then use the Artifact tool: action "read" on the dashboard URL, then action "publish" with file_path dashboard.html and url set to the dashboard URL (keep the title "Blueprint Brief", omit icon).
-Only if the Step 4 summary shows archived > 0: Artifact "publish" with url set to the archive page URL and files {"news_archive.json": "news_archive.json"}, no file_path. Never republish archive.html itself.
+Only if the Step 4 summary shows archived > 0: Artifact "publish" with url set to the archive page URL, files {"news_archive.json": "news_archive.json"}, and file_path set to the repo's own archive.html (the tool now requires file_path even for a files-only update; archive.html itself is never edited, so this is just resending it unchanged).
 
 STEP 6 - Commit, push, land on main, notify
 git add -A; commit "Daily update: N new articles, M archived (YYYY-MM-DD SGT)"; git push origin HEAD. If git branch --show-current is not main, also git push origin HEAD:main (always a fast-forward). If that is refused, do not force: leave main alone and send the diverged notification below.

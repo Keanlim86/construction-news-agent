@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-17T07:12:47+08:00",
+  "last_run": "2026-12-18T07:11:50+08:00",
   "articles": [
-    {
-      "url": "https://www.straitstimes.com/singapore/construction-robots-on-trial-could-be-deployed-as-early-as-2028",
-      "title": "Construction robots on trial could be deployed as early as 2028",
-      "source": "The Straits Times",
-      "category": "New Technology/Innovation",
-      "summary": "JTC and Kajima are trialling autonomous construction machinery -- two excavators and two compactors since January, with autonomous bulldozers and dump trucks to follow in a second phase -- at the Bulim autonomous yard in Jurong Innovation District, aiming to ease manpower constraints and improve worksite safety ahead of a pipeline of at least 800ha of earthworks over the next five years. JTC is targeting deployment at its sites as early as 2028, with the first phase running to early 2027.",
-      "date_published": "2026-09-18",
-      "date_found": "2026-09-18",
-      "is_new_today": false
-    },
     {
       "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/north-south-corridor--revised-completion-timeline-due-to-complex.html",
       "title": "North-South Corridor: Revised Completion Timeline Due to Complex Engineering Works and Challenging Ground Conditions",
@@ -1800,7 +1790,7 @@
       "summary": "LTA's annual sustainability report says Cross Island Line stations will use low-carbon concrete and steel, cutting carbon intensity by up to 20% and 40% respectively, as part of efforts to reduce the carbon footprint of transport infrastructure construction.",
       "date_published": "2026-12-16",
       "date_found": "2026-12-17",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/singapore/smes/singapore-startup-concreteai-seeks-cut-concrete-testing-time-and-save-costs",
@@ -1810,6 +1800,26 @@
       "summary": "Singapore construction-tech startup ConcreteAI uses embedded sensors and real-time data to cut concrete-strength testing time by up to 30% and costs by up to 10 times versus using higher-grade concrete, with its technology deployed on projects including Changi Airport's Terminal 5 and the North-South Corridor.",
       "date_published": "2026-12-16",
       "date_found": "2026-12-17",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/property/sim-lian-jolts-ec-market-low-s428-psf-ppr-sole-bid-admiralty-walk-site-s208-million",
+      "title": "Sim Lian jolts EC market with low S$428 psf ppr sole bid for Admiralty Walk site at S$208 million",
+      "source": "The Business Times",
+      "category": "Project Awards/Tenders",
+      "summary": "Sim Lian submitted the sole bid for an executive condominium site at Admiralty Walk when the tender closed on 17 Dec 2026, offering S$208 million (S$428.21 psf ppr) - 48% below the last comparable EC site and the lowest top EC bid since 2016, raising doubts the tender will be awarded. Analysts linked the weak bidding to the site's industrial-cluster proximity and the government's recently tightened EC rules.",
+      "date_published": "2026-12-17",
+      "date_found": "2026-12-18",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/singtels-arthur-lang-joins-board-capitaland-investment",
+      "title": "Singtel's Arthur Lang joins board of CapitaLand Investment",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "CapitaLand Investment appointed Singtel group CFO Arthur Lang, a former CapitaLand Group CFO, as a non-executive, non-independent director, following its October appointment of Hsieh Fu Hua as independent chairman and the upcoming addition of Temasek's Png Chin Yee to the board from January 2027.",
+      "date_published": "2026-12-17",
+      "date_found": "2026-12-18",
       "is_new_today": true
     }
   ]
