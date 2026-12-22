@@ -1,47 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-22T07:11:22+08:00",
+  "last_run": "2026-12-23T07:11:41+08:00",
   "articles": [
-    {
-      "url": "https://www.straitstimes.com/singapore/environment/land-planned-for-housing-in-tengah-converted-to-park-after-consulting-nature-groups-hdb",
-      "title": "Land planned for housing in Tengah converted to park after consulting nature groups: HDB",
-      "source": "The Straits Times",
-      "category": "Public Feedback/Community",
-      "summary": "HDB has re-designated a 5.4-hectare plot in Tengah originally slated for housing as parkland after an environmental impact assessment and consultation with nature groups found critically endangered wildlife, including the Sunda pangolin, in the area. The rezoning was outlined in an HDB report responding to public feedback on the future Tengah Town Centre, published on 18 September 2026.",
-      "date_published": "2026-09-22",
-      "date_found": "2026-09-23",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.businesstimes.com.sg/international/asean/singapores-bdx-starts-construction-640-mw-ai-data-centre-indonesia",
-      "title": "Singapore's BDx starts construction of 640 MW AI data centre in Indonesia",
-      "source": "The Business Times",
-      "category": "International/Regional News",
-      "summary": "Singapore-headquartered data centre operator BDx has broken ground on a 640MW AI data centre campus in West Java, Indonesia, backed by 845MVA of secured grid power, with the first 120MW building due online in early 2027. The project is part of BDx's wider push to build out hyperscale AI data centre capacity across the region.",
-      "date_published": "2026-09-22",
-      "date_found": "2026-09-23",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.businesstimes.com.sg/property/australias-victoria-state-bans-data-centres-residential-areas-amid-growing-opposition",
-      "title": "Australia's Victoria state bans data centres from residential areas amid growing opposition",
-      "source": "The Business Times",
-      "category": "International/Regional News",
-      "summary": "Victoria, Australia has banned new data centres from residential areas and near schools, imposing a 150-metre buffer from homes and barring their use of drinking water, amid growing community pushback against the sector's rapid growth. The move follows similar public-backlash pressure on data centre development seen elsewhere in Asia.",
-      "date_published": "2026-09-22",
-      "date_found": "2026-09-23",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-corporate-awards-2026/we-dont-want-stay-we-are-ceo-patrick-ng-builds-more-resilient-huationg",
-      "title": "'We don't want to stay as we are': CEO Patrick Ng builds a more resilient Huationg",
-      "source": "The Business Times",
-      "category": "Media Features/Company News",
-      "summary": "Huationg Global CEO Patrick Ng, winner of the Best CEO (small-cap) award at the Singapore Corporate Awards 2026, was profiled on his strategy to diversify the civil engineering and construction materials firm beyond its traditional earthworks and demolition business. Huationg's operations span civil engineering contract works, equipment rental, construction materials and dormitory operations.",
-      "date_published": "2026-09-21",
-      "date_found": "2026-09-23",
-      "is_new_today": false
-    },
     {
       "url": "https://www.mnd.gov.sg/newsroom/speeches/view/speech-by-2m-indranee-rajah-at-the-real-estate-developers-association-of-singapore-redas-mid-autumn-lunch",
       "title": "Second Minister Indranee Rajah announces enhanced Accredited Checker framework for complex construction projects",
@@ -1760,6 +1720,36 @@
       "summary": "KTC Group, the civil engineering group behind Kok Tong Construction and KTC Civil Engineering & Construction, lodged a preliminary prospectus for a planned January 2027 SGX mainboard listing, reporting an S$3.6 billion order book and FY2026 net profit up 35.2% to S$43.4 million. It plans to use IPO proceeds to build up marine reclamation capabilities and target projects such as Long Island, the Greater Southern Waterfront and Cross Island Line Phase 3.",
       "date_published": "2026-12-21",
       "date_found": "2026-12-22",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/property/singapore-property-players-flag-worries-over-job-losses-interest-rates-construction-costs-q3",
+      "title": "Singapore property players flag worries over job losses, interest rates, construction costs in Q3",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "An NUS Ireus survey found Singapore real estate sentiment weakened in Q3 2026, with more than half of respondents citing rising construction costs as a concern, up from 45.5% in Q2, and 88.9% of developers flagging building materials costs.",
+      "date_published": "2026-12-22",
+      "date_found": "2026-12-23",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.shimz.co.jp/en/company/about/news-release/2026/2026060.html",
+      "title": "Shimizu Corporation Forms Capital Alliance with Da-Cin Construction, a Taiwanese General Contractor",
+      "source": "Shimizu Corporation",
+      "category": "Media Features/Company News",
+      "summary": "Shimizu Corporation has acquired a 15% stake in Da-Cin Construction, a Taiwan Grade A general contractor known for semiconductor fab construction, as part of a strategic alliance to expand its Taiwan business in building construction and civil engineering.",
+      "date_published": "2026-12-21",
+      "date_found": "2026-12-23",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/december/Message-from-Temasek-in-appreciation-of-Mr-Miguel-Ko-s-Chairmanship-of-CapitaLand-Investment-Limited.html",
+      "title": "Message from Temasek: In appreciation of Mr Miguel Ko's Chairmanship of CapitaLand Investment Limited",
+      "source": "CapitaLand",
+      "category": "Media Features/Company News",
+      "summary": "Temasek issued a letter of appreciation marking the end of Miguel Ko's chairmanship of CapitaLand Investment Limited on 31 December 2026, after 12 years with the Temasek/CapitaLand group, with Hsieh Fu Hua taking over as incoming chairman.",
+      "date_published": "2026-12-22",
+      "date_found": "2026-12-23",
       "is_new_today": true
     }
   ]
