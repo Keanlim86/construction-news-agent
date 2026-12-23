@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-23T07:11:41+08:00",
+  "last_run": "2026-12-24T07:12:05+08:00",
   "articles": [
-    {
-      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/speech-by-2m-indranee-rajah-at-the-real-estate-developers-association-of-singapore-redas-mid-autumn-lunch",
-      "title": "Second Minister Indranee Rajah announces enhanced Accredited Checker framework for complex construction projects",
-      "source": "Ministry of National Development (speech)",
-      "category": "Policy/Regulatory",
-      "summary": "At REDAS' Mid-Autumn Festival lunch, Second Minister for National Development Indranee Rajah announced that from September 2028, Accredited Checkers and AC Organisations undertaking larger, more complex or higher-risk projects will need to demonstrate recent relevant checking/design experience and a good track record, with a two-year transition period and existing contracts unaffected. BCA will also extend AC/ACO/Specialist AC registration and renewal validity from 12 to 36 months from 2028, alongside a new industry-developed Value Articulation Framework to help developers evaluate AC checking proposals beyond fees alone.",
-      "date_published": "2026-09-23",
-      "date_found": "2026-09-24",
-      "is_new_today": false
-    },
     {
       "url": "https://www.straitstimes.com/singapore/scaffold-netting-used-in-singapore-must-be-fire-retardant-from-march-2027",
       "title": "Scaffold netting at new worksites in Singapore must be fire-retardant from March 2027",
@@ -1730,7 +1720,7 @@
       "summary": "An NUS Ireus survey found Singapore real estate sentiment weakened in Q3 2026, with more than half of respondents citing rising construction costs as a concern, up from 45.5% in Q2, and 88.9% of developers flagging building materials costs.",
       "date_published": "2026-12-22",
       "date_found": "2026-12-23",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.shimz.co.jp/en/company/about/news-release/2026/2026060.html",
@@ -1740,7 +1730,7 @@
       "summary": "Shimizu Corporation has acquired a 15% stake in Da-Cin Construction, a Taiwan Grade A general contractor known for semiconductor fab construction, as part of a strategic alliance to expand its Taiwan business in building construction and civil engineering.",
       "date_published": "2026-12-21",
       "date_found": "2026-12-23",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/december/Message-from-Temasek-in-appreciation-of-Mr-Miguel-Ko-s-Chairmanship-of-CapitaLand-Investment-Limited.html",
@@ -1750,6 +1740,16 @@
       "summary": "Temasek issued a letter of appreciation marking the end of Miguel Ko's chairmanship of CapitaLand Investment Limited on 31 December 2026, after 12 years with the Temasek/CapitaLand group, with Hsieh Fu Hua taking over as incoming chairman.",
       "date_published": "2026-12-22",
       "date_found": "2026-12-23",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/koh-brothers-eco-engineering-unit-settles-construction-dispute-s11-7-million-payout",
+      "title": "Koh Brothers Eco Engineering unit settles construction dispute with S$11.7 million payout",
+      "source": "The Business Times",
+      "category": "Legal & Disputes/Arbitration",
+      "summary": "Koh Brothers Eco Engineering's unit KBCE reached a full and final settlement with its joint venture partner over a construction project dispute, agreeing to pay a net S$11.7 million in two tranches by end-Dec 2026 and end-Jan 2027. This follows a Nov 25 arbitral award ordering KBEE to pay about S$24.5 million and US$4.3 million to the same partner.",
+      "date_published": "2026-12-23",
+      "date_found": "2026-12-24",
       "is_new_today": true
     }
   ]
