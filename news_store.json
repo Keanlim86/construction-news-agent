@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-25T07:10:53+08:00",
+  "last_run": "2026-12-26T07:11:49+08:00",
   "articles": [
-    {
-      "url": "https://www.straitstimes.com/singapore/housing/smart-tech-like-robotics-automation-to-be-used-at-more-bto-sites-from-2027-chee-hong-tat",
-      "title": "Smart tech like robotics, automation to be used at more BTO sites from 2027: Chee Hong Tat",
-      "source": "The Straits Times",
-      "category": "New Technology/Innovation",
-      "summary": "National Development Minister Chee Hong Tat announced at the HDB Awards Ceremony on 25 September that smart technology such as laser-guided screeding robots -- already trialled in 80 flats at Bukit Merah and Ghim Moh -- will be scaled up to at least four more BTO projects in 2027, alongside smart hoists at about half of BTO sites tendered from 2027, to boost construction productivity and cut manpower needs.",
-      "date_published": "2026-09-25",
-      "date_found": "2026-09-26",
-      "is_new_today": false
-    },
     {
       "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/september/ALP_and_CLI_advance_Singapores_logistics_transformation_with_OMEGA_logistics_infrastruture.html",
       "title": "Ally Logistic Property and CapitaLand Investment break ground on S$260m OMEGA 1 Singapore logistics facility",
@@ -1710,6 +1700,36 @@
       "summary": "Koh Brothers Eco Engineering disclosed a full and final settlement of an arbitration dispute between its subsidiary KBCE and a joint-venture partner over a construction project, with KBCE to pay a remaining S$11.7 million after offsetting funds held in the JV account. This follows a Nov 25 tribunal order for KBEE to pay the JV partner about S$24.5 million and US$4.3 million.",
       "date_published": "2026-12-23",
       "date_found": "2026-12-25",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/housing/whats-next-in-2027-land-use-debates-and-housing-trade-offs-beyond-maju-forest-and-gillman-barracks",
+      "title": "What's next in 2027: Wider engagement, clearer trade-offs on land use after Maju Forest, Gillman Barracks debate",
+      "source": "The Straits Times",
+      "category": "Public Feedback/Community",
+      "summary": "Following public backlash over clearing Maju Forest and Gillman Barracks for housing, National Development Minister Chee Hong Tat says authorities will adopt more extensive consultation and clearer explanations of land-use trade-offs for similar sites in 2027, as HDB plans to launch 20,000 BTO flats including a record 7,400 two-room flexi flats.",
+      "date_published": "2026-12-24",
+      "date_found": "2026-12-26",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/international/asean/philippine-builder-vista-land-seeks-loan-avert-bond-default",
+      "title": "Philippine builder Vista Land seeks loan to avert bond default",
+      "source": "The Business Times",
+      "category": "International/Regional News",
+      "summary": "Philippine homebuilder Vista Land & Lifescapes, controlled by billionaire Manuel Villar, is seeking a bank loan to help repay 8.2 billion pesos (US$127.7 million) of notes maturing on Dec 29, after narrowly avoiding default earlier this month on another bond payment amid a sluggish property market.",
+      "date_published": "2026-12-24",
+      "date_found": "2026-12-26",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/international/asean/vietnams-us22-billion-airport-push-continues-despite-long-thanh-delays",
+      "title": "Vietnam's US$22 billion airport push continues despite Long Thanh delays",
+      "source": "The Business Times",
+      "category": "International/Regional News",
+      "summary": "Vietnam's Construction Ministry has backed a proposal to delay the commercial opening of Long Thanh International Airport from Dec 24, 2026 to October 2027 as the passenger terminal, cargo terminal, car park and airport management system remain unfinished, even as the country pursues a US$22.1 billion airport-expansion plan to 36 airports by 2030.",
+      "date_published": "2026-12-24",
+      "date_found": "2026-12-26",
       "is_new_today": true
     }
   ]
