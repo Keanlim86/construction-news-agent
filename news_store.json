@@ -1,47 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-27T07:10:17+08:00",
+  "last_run": "2026-12-28T07:10:03+08:00",
   "articles": [
-    {
-      "url": "https://www.mnd.gov.sg/newsroom/speeches/view/speech-by-minister-chee-hong-tat-at-the-hdb-awards-ceremony-2026",
-      "title": "Minister Chee Hong Tat details Smart Passenger and Material Hoist, screeding robot rollout, and Shortened Time for Completion Scheme at HDB Awards 2026",
-      "source": "Ministry of National Development (speech)",
-      "category": "New Technology/Innovation",
-      "summary": "At the HDB Awards Ceremony 2026, Minister Chee Hong Tat gave fuller detail on two productivity technologies being scaled up at BTO sites from 2027: the Smart Passenger and Material Hoist, which uses LiDAR and anti-pinch sensors to operate without a dedicated operator so one worker can supervise up to three hoists, and screeding robots that automate floor-levelling; he said HDB has been asked to work towards deploying both at all new BTO sites, beyond the initially announced roughly 50%. He also highlighted the Shortened Time for Completion Scheme (STCS), which lets contractors propose innovative construction methods and technologies and factor the added cost into their tender bids for HDB to assess.",
-      "date_published": "2026-09-25",
-      "date_found": "2026-09-28",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.globenewswire.com/news-release/2026/09/28/3369483/0/en/vsmc-celebrates-the-grand-opening-of-its-first-300mm-fab-in-singapore.html",
-      "title": "VSMC celebrates grand opening of its first 300mm fab in Singapore",
-      "source": "GlobeNewswire",
-      "category": "Project Awards/Tenders",
-      "summary": "VSMC (VisionPower Semiconductor Manufacturing Company), a joint venture between Vanguard International Semiconductor Corporation and NXP Semiconductors, held the grand opening of its first 300mm (12-inch) wafer fab in Tampines on 28 September 2026, after a 22-month construction period that began with groundbreaking in December 2024. The LEED- and BCA Green Mark-certified, fully automated smart facility is now in risk production with yields exceeding 99%, targeting volume production in Q1 2027 and full capacity of about 44,000 wafers per month by 2029, creating roughly 1,600 jobs.",
-      "date_published": "2026-09-28",
-      "date_found": "2026-09-28",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.straitstimes.com/singapore/environment/solar-powered-air-cons-freeze-tech-and-fan-jakketos-among-innovative-cooling-gadgets-on-the-market",
-      "title": "Solar-powered air-con, freeze-tech and 'fan-jakketos' among innovative cooling gadgets on the market",
-      "source": "The Straits Times",
-      "category": "New Technology/Innovation",
-      "summary": "A Straits Times roundup of innovative cooling gadgets includes Freeze Tech's cooling inner wear, a moisture/perspiration-activated fabric that can cool the wearer by up to 9 degrees C and withstands more than 50 wash cycles; the article notes at least one Singapore construction company is trialling this cooling inner wear with its outdoor workers. The trial is a heat-stress mitigation technology relevant to the sector as it prepares for MOM's mandatory heat stress protection measures taking effect December 2026.",
-      "date_published": "2026-09-27",
-      "date_found": "2026-09-28",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.tipranks.com/news/company-announcements/koh-brothers-eco-flags-arbitration-exposure-of-up-to-s20-5m",
-      "title": "Koh Brothers Eco Engineering faces up to S$57.6m in potential liabilities over arbitration with JV partner",
-      "source": "TipRanks (SGX announcement)",
-      "category": "Legal & Disputes/Arbitration",
-      "summary": "Koh Brothers Eco Engineering's subsidiary Koh Brothers Building & Civil Engineering Contractor is in arbitration with a joint venture partner over a construction project; tribunals have valued the partner's counterclaims at about S$20.5 million plus related costs of more than S$5.1 million and US$4.1 million. The company's High Court applications to set aside the subcontract arbitration awards were dismissed, more than S$40 million remains held in the joint venture account pending distribution, and the partner is seeking a final payment order -- The Straits Times reported the aggregate potential exposure at nearly S$57.6 million. Koh Brothers Eco is assessing the impact on its results for the year ending 31 December 2026.",
-      "date_published": "2026-08-18",
-      "date_found": "2026-09-28",
-      "is_new_today": false
-    },
     {
       "url": "https://www.straitstimes.com/singapore/worker-dies-after-falling-from-height-at-bto-construction-site-at-tanjong-rhu-road",
       "title": "Worker dies after falling from height at BTO construction site in Tanjong Rhu Road",
@@ -1730,7 +1690,7 @@
       "summary": "Bedok South and Sungei Bedok MRT stations opened on 26 Dec, completing the fifth and final stage of the Thomson-East Coast Line, while Xilin station on the Downtown Line extension also opened; construction on the TEL's eastern stretch began in 2016 and the line now has 29 stations spanning 42.8km.",
       "date_published": "2026-12-26",
       "date_found": "2026-12-27",
-      "is_new_today": true
+      "is_new_today": false
     }
   ]
 }
