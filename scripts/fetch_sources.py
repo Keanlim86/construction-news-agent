@@ -6,8 +6,9 @@ Straits Times RSS, Business Times RSS, the ST MND tag page, the LTA newsroom
 listing, MND speeches + press releases (via MND's Directus API), the MOM
 (Ministry of Manpower) press-releases listing, the BCA newsroom RSS,
 Shimizu Corporation's English "News & Information" listing, UOL Group's
-press-releases listing, the CapitaLand newsroom (via its listing API), and the
-Strata Titles Boards' News & Judgments listing. It keeps items inside the date
+press-releases listing, the CapitaLand newsroom (via its listing API), the
+Strata Titles Boards' News & Judgments listing, and 8world's (Chinese) Google
+News sitemap. It keeps items inside the date
 window whose URL is not already in news_store.json or news_archive.json,
 applies a loose construction-relevance keyword filter (the model still makes
 the final call), and prints one line per candidate.
@@ -52,6 +53,13 @@ BCA_RSS = "https://www1.bca.gov.sg/resources/newsroom/rss.xml"
 SHIMIZU_LIST = "https://www.shimz.co.jp/en/information/"
 UOL_LIST = "https://www.uol.com.sg/investors-and-media/press-releases/"
 STB_LIST = "https://www.stratatb.gov.sg/news-and-judgments/"
+# 8world (Mediacorp, Chinese). The Google News sitemap advertised in its
+# robots.txt holds about the last two days; don't use /api/* (disallowed).
+EIGHTWORLD_SITEMAP = "https://www.8world.com/google-news-sitemap/171"
+# Titles are Chinese, so they need their own keyword filter.
+RELEVANT_ZH = re.compile("建筑|建设|建造|建屋|工地|工程|组屋|客工|承包|发展商|地铁站|建设局|人力部|"
+                         "市区重建|陆交局|裕廊集团|宿舍|起重机|吊机|坍塌|倒塌|脚手架|招标|中标|地段|"
+                         "房地产|私宅|翻新|水泥|钢筋")
 # CapitaLand's newsroom page fills its list client-side from this AEM endpoint
 # (selectors copied from the page's JS; {years} = "<last year>-<this year>").
 CAPITALAND_API = ("https://www.capitaland.com/api-v1/capitaland/newslisting.listFrom.tags"
@@ -275,6 +283,23 @@ def capitaland():
     return out
 
 
+def eightworld():
+    # Local and video sections only; world/SEA/lifestyle items are not SG construction news.
+    out = []
+    for block in re.findall(r"<url>(.*?)</url>", get(EIGHTWORLD_SITEMAP), re.S):
+        loc = re.search(r"<loc>(.*?)</loc>", block)
+        d = re.search(r"<news:publication_date>(.*?)</news:publication_date>", block)
+        t = re.search(r"<news:title>(.*?)</news:title>", block, re.S)
+        if not loc or not t:
+            continue
+        url = clean(loc.group(1))
+        if urllib.parse.urlparse(url).path.split("/")[1] not in ("singapore", "videos", "finance"):
+            continue
+        date = datetime.fromisoformat(d.group(1)).astimezone(SGT).date() if d else None
+        out.append({"src": "8world", "date": date, "title": clean(t.group(1)), "url": url, "blurb": ""})
+    return out
+
+
 def mnd_query(params):
     return json.loads(get(MND_API + "?" + urllib.parse.urlencode(params)))["data"]
 
@@ -315,7 +340,7 @@ def list_candidates(days):
         ("ST RSS", lambda: rss(ST_RSS, "ST")), ("BT RSS", lambda: rss(BT_RSS, "BT")),
         ("ST MND tag", st_mnd_tag), ("LTA", lta), ("MND", mnd), ("MOM", mom),
         ("BCA RSS", lambda: rss(BCA_RSS, "BCA")), ("Shimizu", shimizu), ("UOL", uol),
-        ("CapitaLand", capitaland), ("STB", stratatb),
+        ("CapitaLand", capitaland), ("STB", stratatb), ("8world", eightworld),
     ]
     lines, stats, errors = [], [], []
     for name, fn in sources:
@@ -340,7 +365,8 @@ def list_candidates(days):
             is_mom = it["src"] == "MOM"
             if is_mom and MOM_SKIP.search(it["title"]):
                 continue
-            if not is_mnd and not is_mom and not RELEVANT.search(text):
+            relevant = RELEVANT_ZH if it["src"] == "8world" else RELEVANT
+            if not is_mnd and not is_mom and not relevant.search(text):
                 continue
             if it["src"].startswith("LTA") and LTA_SKIP.search(it["title"]):
                 continue

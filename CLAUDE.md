@@ -217,6 +217,16 @@ Skip any unreachable/paywalled source and continue.
     a `searches.txt` query (`Singapore Strata Titles Board OR MCST ruling OR
     dispute OR tribunal`) covers same-week press reports like Zaobao's, which
     isn't itself a direct source.
+  - **8world** (Mediacorp, Chinese) added 2026-12-30 at the user's request
+    after its 29 Dec IDA Technology BIMatrix 2.0 story was missed. Read through
+    the Google News sitemap advertised in its robots.txt
+    (`8world.com/google-news-sitemap/171`: title, publish time, URL; holds only
+    about two days, enough for a daily run but a failed run can lose items).
+    `/api/*` (including the RSS feed there) is disallowed by robots.txt, so
+    don't use it. Only `/singapore/`, `/videos/` and `/finance/` paths are kept,
+    filtered by the Chinese keywords in `RELEVANT_ZH`. `text URL` reads the
+    articles. Store an **English title and summary**, source "8world"; skip a
+    video clip that repeats an article.
 - **Category seeds**: safety, sustainability, manpower, disputes, tenders, plus
   dedicated queries:
   - Tech: `Singapore construction robots OR robotics OR automation OR autonomous machinery OR BIM`
@@ -423,6 +433,7 @@ When the user reports a missed story, fix the source gap, not just the query:
 | 11-20 | [UOL/CLD sell 1,143 of 1,268 Thomson Reserve units (>90%) at launch, avg $2,900 psf](https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/october/thomson-reserve-sold-90-per-cent-launch.html) (31 Oct) | 9 | Source not fetched: CapitaLand newsroom (JS-rendered) was not read; found while adding its listing API as a source |
 | 11-20 | [Tampines Mall completes S$24m AEI](https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/november/tampines-mall-completes-sgd24-million-asset-enhancement-initiative-with-21-new-brands-and-the-east-largest-beauty-cluster.html) (10 Nov) | 4 | Same as above; title lacks construction keywords, so RSS/search coverage would also have been filtered |
 | 12-14 | [Zaobao: two commercial-unit owners lose bid for 17 orders over residents' use of commercial carpark, STB orders them to pay $12,000 costs](https://www.zaobao.com.sg/en/news/singapore/two-owners-lose-bid-17-orders-over-residents-use-commercial-carpark-ordered-pay-12000-costs) (12 Dec) | 2 | Not indexed by search (no query targeted Strata Titles Board/MCST rulings) and Zaobao isn't a direct source; the STB's own decisions listing is server-rendered and readable but its written grounds lag press coverage by weeks, so it alone wouldn't have caught this one either (STB listing now added to `fetch_sources.py` as a backstop; a dedicated `searches.txt` query now covers press reports) |
+| 12-30 | [8world: local firm's VR/AI design tool BIMatrix 2.0](https://www.8world.com/singapore/be-industry-digital-transformation-with-new-technologies-3381396) (IDA Technology, 29 Dec); also backfilled 28 Dec BCA young-talent survey and Riviera MRT noise barriers | 7 | Source not fetched: no Chinese-language outlet was read (8world sitemap now in `fetch_sources.py`) |
 
 Related non-miss (2026-09-21): an ST Jurong Port Road hose-strike death was
 already stored via a MustShareNews URL — URL dedup working as designed.

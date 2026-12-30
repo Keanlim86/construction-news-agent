@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-30T07:11:50+08:00",
+  "last_run": "2026-12-30T11:14:11+08:00",
   "articles": [
     {
       "url": "https://www.straitstimes.com/singapore/courts-crime/company-director-gave-bribes-to-win-construction-project-at-spores-defence-research-organisation",
@@ -1619,6 +1619,36 @@
       "category": "International/Regional News",
       "summary": "Philippine developer Vista Land & Lifescapes, controlled by billionaire Manuel Villar, obtained an extension on 8.2 billion pesos (US$127.7 million) of notes due Dec 29 to avert default, amid concerns over more than US$2 billion in outstanding debt after quarterly revenue fell nearly 50% and net income collapsed 98%.",
       "date_published": "2026-12-29",
+      "date_found": "2026-12-30",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.8world.com/singapore/be-industry-digital-transformation-with-new-technologies-3381396",
+      "title": "Local firm develops virtual reality design tool to let builders 'walk through' buildings before work starts",
+      "source": "8world",
+      "category": "New Technology/Innovation",
+      "summary": "IDA Technology is preparing BIMatrix 2.0, which combines building model data, virtual reality and AI to spot design problems before construction, and which the company says can cut rework by more than 30%. A free version is planned for early next year.",
+      "date_published": "2026-12-29",
+      "date_found": "2026-12-30",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.8world.com/singapore/bca-need-more-young-talents-to-join-be-sector-3381391",
+      "title": "Fewer than 30% of respondents willing to join construction; BCA looks to technology to draw young talent",
+      "source": "8world",
+      "category": "Manpower/Labour",
+      "summary": "A BCA survey found that while most Singaporeans see the construction sector as important, fewer than 30% of respondents would consider joining it. BCA said at least 1,000 new architects and engineers are needed each year over the next decade.",
+      "date_published": "2026-12-28",
+      "date_found": "2026-12-30",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.8world.com/singapore/punggol-mrt-construction-noise-barriers-3382876",
+      "title": "Noise barriers raised to 12m at Riviera MRT station worksite to ease disturbance to residents",
+      "source": "8world",
+      "category": "Public Feedback/Community",
+      "summary": "Noise barriers around the future Riviera MRT station worksite in Punggol have been raised to 12m after more complaints from residents. LTA said limited space and underground utilities had prevented installing them at that height earlier.",
+      "date_published": "2026-12-28",
       "date_found": "2026-12-30",
       "is_new_today": true
     }
