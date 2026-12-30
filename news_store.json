@@ -1,27 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2026-12-30T11:14:11+08:00",
+  "last_run": "2026-12-31T07:11:49+08:00",
   "articles": [
-    {
-      "url": "https://www.straitstimes.com/singapore/courts-crime/company-director-gave-bribes-to-win-construction-project-at-spores-defence-research-organisation",
-      "title": "Company director gave bribes to win construction project at S'pore's defence research organisation",
-      "source": "The Straits Times",
-      "category": "Legal & Disputes/Arbitration",
-      "summary": "A former senior executive director of Wah Loon Engineering pleaded guilty to abetting corrupt gratification in a scheme to help win a $46m addition-and-alteration contract at DSO National Laboratories; at least $150,000 was paid to a DSO facilities manager between 2018 and 2019.",
-      "date_published": "2026-09-30",
-      "date_found": "2026-10-01",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.businesstimes.com.sg/property/frasers-property-and-mitsubishi-estate-redevelop-valley-point-and-frasers-suites-singapore",
-      "title": "Frasers Property and Mitsubishi Estate to redevelop Valley Point and Frasers Suites Singapore",
-      "source": "The Business Times",
-      "category": "Media Features/Company News",
-      "summary": "Frasers Property (51%) and Mitsubishi Estate (49%) formed a joint venture to redevelop Valley Point and Frasers Suites Singapore on River Valley Road into a freehold mixed-use development with 407 residential units and 184 serviced-residence units, launching in 2027 and completing in 2031.",
-      "date_published": "2026-09-30",
-      "date_found": "2026-10-01",
-      "is_new_today": false
-    },
     {
       "url": "https://www.straitstimes.com/singapore/canberra-drive-ec-site-draws-crowd-of-13-bids-top-bid-from-santarli-led-joint-venture-sets-record",
       "title": "Canberra Drive EC site draws 13 bids; top bid from Santarli-led joint venture sets record",
@@ -1610,7 +1590,7 @@
       "summary": "Three people were taken to hospital on Dec 26 after a section of false ceiling collapsed in a Golden Village cinema hall at Suntec City, reportedly caused by water leakage from the rooftop; the affected hall has been closed and the incident is under investigation.",
       "date_published": "2026-12-29",
       "date_found": "2026-12-30",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.businesstimes.com.sg/international/asean/philippine-builder-vista-land-extends-debt-maturity-amid-strains",
@@ -1620,7 +1600,7 @@
       "summary": "Philippine developer Vista Land & Lifescapes, controlled by billionaire Manuel Villar, obtained an extension on 8.2 billion pesos (US$127.7 million) of notes due Dec 29 to avert default, amid concerns over more than US$2 billion in outstanding debt after quarterly revenue fell nearly 50% and net income collapsed 98%.",
       "date_published": "2026-12-29",
       "date_found": "2026-12-30",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.8world.com/singapore/be-industry-digital-transformation-with-new-technologies-3381396",
@@ -1630,7 +1610,7 @@
       "summary": "IDA Technology is preparing BIMatrix 2.0, which combines building model data, virtual reality and AI to spot design problems before construction, and which the company says can cut rework by more than 30%. A free version is planned for early next year.",
       "date_published": "2026-12-29",
       "date_found": "2026-12-30",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.8world.com/singapore/bca-need-more-young-talents-to-join-be-sector-3381391",
@@ -1640,7 +1620,7 @@
       "summary": "A BCA survey found that while most Singaporeans see the construction sector as important, fewer than 30% of respondents would consider joining it. BCA said at least 1,000 new architects and engineers are needed each year over the next decade.",
       "date_published": "2026-12-28",
       "date_found": "2026-12-30",
-      "is_new_today": true
+      "is_new_today": false
     },
     {
       "url": "https://www.8world.com/singapore/punggol-mrt-construction-noise-barriers-3382876",
@@ -1650,6 +1630,66 @@
       "summary": "Noise barriers around the future Riviera MRT station worksite in Punggol have been raised to 12m after more complaints from residents. LTA said limited space and underground utilities had prevented installing them at that height earlier.",
       "date_published": "2026-12-28",
       "date_found": "2026-12-30",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/ktc-group-launches-ipo-31-million-shares-s0-53-each",
+      "title": "KTC Group launches IPO with 31 million shares at S$0.53 each",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "KTC Group, the civil engineering company behind Kok Tong Construction and KTC Civil Engineering & Construction, launched its IPO of 31 million shares at S$0.53 each, aiming to raise S$48.3 million for equipment, AI/robotics adoption and talent. FY2026 revenue rose 33.8% to S$893.5 million with an order book of S$3.6 billion as at June 30.",
+      "date_published": "2026-12-30",
+      "date_found": "2026-12-31",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/civil-engineering-company-jin-choon-files-preliminary-prospectus-catalist-ipo",
+      "title": "Civil engineering company Jin Choon files preliminary prospectus for Catalist IPO",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "Singapore civil engineering and infrastructure firm Jin Choon Holding, which specialises in road, drainage and micro-tunnelling works, filed a preliminary prospectus for a Catalist IPO, reporting a 38.1% revenue rise to S$31.5 million for the six months ended June 30.",
+      "date_published": "2026-12-30",
+      "date_found": "2026-12-31",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/property/wee-hurs-next-gen-chief-goh-wee-ping-eyes-student-housing-co-living-sectors",
+      "title": "Wee Hur's next-gen chief Goh Wee Ping eyes student housing, co-living sectors",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "Wee Hur announced a leadership succession: CIO Goh Wee Ping will become group CEO on Jan 5, 2027, succeeding his father Goh Yeow Lian, who remains executive chairman. Construction and workers' dormitories remain core businesses, with the group's construction arm holding a S$598.9 million order book as at June 30, alongside plans to expand student housing and co-living.",
+      "date_published": "2026-12-29",
+      "date_found": "2026-12-31",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/property/bukit-sembawang-buys-lee-rubber-kallang-site-s1-billion-total-land-cost",
+      "title": "Bukit Sembawang buys Lee Rubber Kallang site at S$1 billion total land cost",
+      "source": "The Business Times",
+      "category": "Project Awards/Tenders",
+      "summary": "Bukit Sembawang is acquiring part of Kallang Distripark from a Lee Rubber-linked entity at a total land cost of S$1 billion, including land betterment charges and a lease upgrade premium, to build a waterfront residential project with first-storey commercial space and public park/promenade infrastructure.",
+      "date_published": "2026-12-30",
+      "date_found": "2026-12-31",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.8world.com/singapore/lta-ban-on-caged-lorries-ferrying-workers-from-january-2027-3384686",
+      "title": "LTA reminds operators: caged-lorry ban for ferrying workers starts Jan 1, 2027",
+      "source": "8world",
+      "category": "Policy/Regulatory",
+      "summary": "The Land Transport Authority reminded lorry operators that from Jan 1, 2027, caged lorry backs can no longer be used to ferry workers (though still permitted for goods), to improve worker safety and reduce the risk of workers being trapped in emergencies; first offenders face fines up to $20,000 and/or two years' jail, doubled for repeat offenders.",
+      "date_published": "2026-12-30",
+      "date_found": "2026-12-31",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.8world.com/singapore/strong-demand-for-construction-talent-as-civil-engineers-and-construction-3384656",
+      "title": "Construction talent in strong demand: civil engineers and construction workers top job vacancy lists",
+      "source": "8world",
+      "category": "Manpower/Labour",
+      "summary": "Preliminary MOM data for September showed civil engineers topped PMET job vacancies and construction workers topped non-PMET vacancies, with the construction sector alone posting 2,210 construction worker openings; experts attributed this to major infrastructure projects like Changi Terminal 5 and a declining pipeline of built-environment graduates.",
+      "date_published": "2026-12-30",
+      "date_found": "2026-12-31",
       "is_new_today": true
     }
   ]
