@@ -1,27 +1,7 @@
 {
   "schema_version": 1,
-  "last_run": "2027-01-01T07:12:15+08:00",
+  "last_run": "2027-01-02T07:11:22+08:00",
   "articles": [
-    {
-      "url": "https://technode.global/2026/09/30/japans-toppan-us-broadcom-open-singapores-first-high-end-ai-chip-substrate-plant/",
-      "title": "Japan's TOPPAN, US Broadcom open Singapore's first high-end AI chip substrate plant",
-      "source": "TechNode Global",
-      "category": "Project Awards/Tenders",
-      "summary": "Toppan Holdings and Broadcom's joint venture Advanced Substrate Technologies officially opened Singapore's first high-end FC-BGA chip substrate plant in Jurong Lake District on 30 September 2026, a 9.5-hectare facility with capacity for 315 staff producing substrates for AI and networking chips. Construction began in March 2024, with high-volume production targeted for later in 2026.",
-      "date_published": "2026-09-30",
-      "date_found": "2026-10-03",
-      "is_new_today": false
-    },
-    {
-      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/grantors-informed-rts-link-service-targeted-feb-2027.html",
-      "title": "Grantors Informed by RTSO that RTS Link Service Commencement Targeted for February 2027",
-      "source": "Land Transport Authority",
-      "category": "Project Awards/Tenders",
-      "summary": "LTA and Malaysia's Ministry of Transport said RTS Operations Pte Ltd now expects Johor Bahru-Singapore RTS Link passenger service to commence in February 2027, a one-month delay from the original January 2027 target, pending final system tests by 31 December 2026 and independent safety certification; infrastructure works on both sides are substantially complete.",
-      "date_published": "2026-10-02",
-      "date_found": "2026-10-03",
-      "is_new_today": false
-    },
     {
       "url": "https://www.straitstimes.com/singapore/transport/complex-works-tough-terrain-building-jurong-region-line-no-easy-task1",
       "title": "Complex works, tough terrain: Building Jurong Region Line no easy task",
@@ -1660,6 +1640,46 @@
       "summary": "The Ministry of Manpower's latest data shows that as of September 2026, demand for construction-related talent was strong, with civil engineers topping job vacancies among PMETs and construction workers topping vacancies among non-PMETs.",
       "date_published": "2026-12-30",
       "date_found": "2027-01-01",
+      "is_new_today": false
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/transport/jb-spore-rts-link-trial-runs-and-system-tests-complete-next-stage-is-safety-certification-licences",
+      "title": "JB-S'pore RTS Link trial runs and system tests complete, next stage is safety certification, licences",
+      "source": "The Straits Times",
+      "category": "Project Awards/Tenders",
+      "summary": "Trial runs and system testing on the Johor Bahru-Singapore Rapid Transit System (RTS) Link were completed as of 31 Dec, clearing the way for the cross-border rail operator to seek safety certifications and operating licences from Singapore's LTA and Malaysia's Transport Ministry. The service, run by joint venture RTS Operations (SMRT and Prasarana), is now slated to open in February 2027.",
+      "date_published": "2026-12-31",
+      "date_found": "2027-01-02",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-thomson-medical-siic-environment-wee-hur-taka-jewellery",
+      "title": "Stocks to watch: Thomson Medical, SIIC Environment, Wee Hur, Taka Jewellery",
+      "source": "The Business Times",
+      "category": "Media Features/Company News",
+      "summary": "Singapore-listed Wee Hur Holdings announced a leadership transition on 31 Dec, with chief investment officer Goh Wee Ping succeeding his father, Goh Yeow Lian, as group chief executive effective 5 Jan 2027. The elder Goh will step down as managing director on 1 Jan and remain executive chairman.",
+      "date_published": "2026-12-31",
+      "date_found": "2027-01-02",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/property/chinas-country-garden-suspends-payments-more-us12-billion-offshore-debt",
+      "title": "China's Country Garden suspends payments on more than US$12 billion offshore debt",
+      "source": "The Business Times",
+      "category": "International/Regional News",
+      "summary": "Chinese developer Country Garden said on 31 Dec it will suspend principal, interest and redemption payments on offshore debt obligations with an original principal of more than US$12 billion, citing a challenging offshore financing environment and weak sales. The company said it is exploring a comprehensive solution and will engage key offshore creditors on restructuring options.",
+      "date_published": "2026-12-31",
+      "date_found": "2027-01-02",
+      "is_new_today": true
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/property/china-court-declares-evergrandes-main-property-unit-bankrupt",
+      "title": "China court declares Evergrande's main property unit bankrupt",
+      "source": "The Business Times",
+      "category": "International/Regional News",
+      "summary": "The Guangzhou Intermediate People's Court declared China Evergrande's main property development unit, Hengda Real Estate, bankrupt on 31 Dec after finding its assets insufficient to cover about 1.2 trillion yuan (US$171 billion) in creditor claims. The ruling is separate from the Hong Kong court's 2024 liquidation order against Evergrande's Hong Kong-listed parent.",
+      "date_published": "2026-12-31",
+      "date_found": "2027-01-02",
       "is_new_today": true
     }
   ]
